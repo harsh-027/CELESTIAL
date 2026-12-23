@@ -1,4 +1,4 @@
 # CELESTIAL
-This is my first repository.
+ my first repository.
 <br>
 Author-Harshit Srivastava
